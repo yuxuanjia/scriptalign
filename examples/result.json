@@ -1,0 +1,122 @@
+[
+  {
+    "status": "match",
+    "lines": [
+      1
+    ],
+    "segment_ids": [
+      1
+    ],
+    "script": [
+      "门还开着吗？"
+    ],
+    "heard": [
+      "门还开着吗"
+    ],
+    "start": 0.5,
+    "end": 1.8,
+    "similarity": 1.0
+  },
+  {
+    "status": "match",
+    "lines": [
+      2
+    ],
+    "segment_ids": [
+      2,
+      3
+    ],
+    "script": [
+      "Wait for the light."
+    ],
+    "heard": [
+      "Wait for",
+      "the lights!"
+    ],
+    "start": 2.1,
+    "end": 3.8,
+    "similarity": 0.968
+  },
+  {
+    "status": "match",
+    "lines": [
+      3
+    ],
+    "segment_ids": [
+      4
+    ],
+    "script": [
+      "别走。"
+    ],
+    "heard": [
+      "别走"
+    ],
+    "start": 4.0,
+    "end": 4.8,
+    "similarity": 1.0
+  },
+  {
+    "status": "extra",
+    "lines": [],
+    "segment_ids": [
+      5
+    ],
+    "script": [],
+    "heard": [
+      "停一下，换道具"
+    ],
+    "start": 5.0,
+    "end": 6.0,
+    "similarity": null
+  },
+  {
+    "status": "missing",
+    "lines": [
+      4
+    ],
+    "segment_ids": [],
+    "script": [
+      "灯在哪里？"
+    ],
+    "heard": [],
+    "start": null,
+    "end": null,
+    "similarity": null
+  },
+  {
+    "status": "match",
+    "lines": [
+      5
+    ],
+    "segment_ids": [
+      6
+    ],
+    "script": [
+      "别走。"
+    ],
+    "heard": [
+      "别走"
+    ],
+    "start": 6.3,
+    "end": 7.0,
+    "similarity": 1.0
+  },
+  {
+    "status": "match",
+    "lines": [
+      6
+    ],
+    "segment_ids": [
+      7
+    ],
+    "script": [
+      "等雾散了再过桥。"
+    ],
+    "heard": [
+      "等雾散了再过桥"
+    ],
+    "start": 7.8,
+    "end": 10.0,
+    "similarity": 1.0
+  }
+]
